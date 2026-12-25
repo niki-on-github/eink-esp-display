@@ -3,8 +3,14 @@ name: grafana esp dashboard container
 on:
   workflow_dispatch:
   push:
+    branches:
+    - testing
     tags:
     - "v*.*.*"
+    # only applies to branch pushes, tags always build
+    paths:
+    - "grafana/**"
+    - ".github/workflows/grafana.yaml"
   pull_request:
     types:
     - opened

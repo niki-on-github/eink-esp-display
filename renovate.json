@@ -3,10 +3,13 @@
   "extends": ["config:recommended"],
   "includePaths": [".github/workflows/**", "grafana/**"],
   "enabledManagers": ["github-actions", "dockerfile", "pip_requirements", "nix"],
+  "automerge": true,
+  "platformAutomerge": false,
   "nix": {
     "enabled": true
   },
   "lockFileMaintenance": {
-    "enabled": true
+    "enabled": true,
+    "automerge": true
   }
 }

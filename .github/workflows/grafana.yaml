@@ -9,6 +9,7 @@ on:
     types:
     - opened
     - reopened
+    - synchronize
 
 env:
   REGISTRY_IMAGE: ghcr.io/niki-on-github/grafana-esp-bridge

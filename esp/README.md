@@ -25,6 +25,20 @@ pub const REFRESH_INTERVAL_IN_MINUTES: u64 = 1;
 
 ## Build Setup
 
+### Nix (x86_64-linux)
+
+`flake.nix` provides the complete toolchain, all versions are pinned in `flake.lock`. Create `src/config.rs` as described above, then:
+
+```sh
+cd esp
+nix develop
+cargo build
+```
+
+To flash the device your user needs access to the serial port (e.g. group `dialout`).
+
+### VM (without Nix)
+
 Create VM:
 
 ```sh

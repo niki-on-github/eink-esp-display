@@ -35,6 +35,14 @@ nix develop
 cargo build
 ```
 
+Flash the result and open the serial monitor:
+
+```sh
+./flash.sh                      # result of `cargo build`
+./flash.sh --release            # result of `cargo build --release`
+./flash.sh --port /dev/ttyUSB0  # further options are passed to espflash
+```
+
 To flash the device your user needs access to the serial port (e.g. group `dialout`).
 
 ### VM (without Nix)
